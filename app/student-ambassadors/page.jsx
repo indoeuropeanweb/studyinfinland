@@ -60,101 +60,37 @@ const page = () => {
 
   const students = [
   {
-    "name": "Lovepreet Singh",
-    "university": "SMK University of Applied Social Sciences",
-    "country": "Lithuania",
-    "course": "Bachelor of Science in Nursing",
+    "name": "Angad Dev",
+    "university": "XAMK – South-Eastern Finland University of Applied Sciences",
+    "country": "Finland",
+    "course": "Entrepreneurship and Startups",
     "img_url": "/images/student-ambassadors/student-01.webp",
-    "testimonial": "Choosing the Study in Lithuania Centre was one of the best decisions for my study abroad journey. From admission guidance to Lithuania student visa support, the team assisted me at every step. Today, I am happily pursuing my Nursing degree in Lithuania."
+    "testimonial": "My journey towards studying in Finland has been an exciting experience. The guidance I received throughout the admission and visa preparation process helped me understand each step clearly. From arranging documents to completing the necessary formalities, the support made the process easier to manage. I am looking forward to starting my academic journey at XAMK and exploring new opportunities in Finland."
   },
   {
-    "name": "Vansh Kapoor",
-    "university": "SMK University of Applied Social Sciences",
-    "country": "Lithuania",
-    "course": "Bachelor's in Business Building",
+    "name": "Bhavyata Bharatbhai Bhatt",
+    "university": "University of Vaasa",
+    "country": "Finland",
+    "course": "Master's in Software Engineering",
     "img_url": "/images/student-ambassadors/student-02.webp",
-    "testimonial": "I always wanted to study in Lithuania, and the guidance I received made the process simple and stress-free. The team helped me with university applications, documentation, and visa preparation. I am thankful for their continuous support."
+    "testimonial": "Studying in Finland has been an important step towards achieving my academic and professional goals. The admission and visa process involved several formalities, but having proper guidance helped me stay organised and confident. I am excited to pursue my Master's in Software Engineering at the University of Vaasa and gain international academic exposure."
   },
   {
-    "name": "Jourdaine John D'Souza",
-    "university": "SMK University of Applied Social Sciences",
-    "country": "Lithuania",
-    "course": "Bachelor's in Business Management",
+    "name": "Jagrit Handa",
+    "university": "SAMK – Satakunta University of Applied Sciences",
+    "country": "Finland",
+    "course": "Bachelor's in Computer Science",
     "img_url": "/images/student-ambassadors/student-03.webp",
-    "testimonial": "My experience was excellent from start to finish. The counselling sessions helped me choose the right course and university. Thanks to their expertise in the Lithuania admission process, I successfully secured my place at a leading Lithuanian university."
+    "testimonial": "Choosing Finland for my higher education has been an exciting decision. The entire preparation process helped me understand the admission requirements, documentation and visa formalities better. I am happy to take this step towards my future and look forward to learning new skills while studying Computer Science at SAMK."
   },
   {
-    "name": "Vijaya Gowthami Bowddu",
-    "university": "Kazimieras Simonavicius University",
-    "country": "Lithuania",
-    "course": "Master in Computer Science (Artificial Intelligence)",
+    "name": "Kajal",
+    "university": "Karelia University of Applied Sciences",
+    "country": "Finland",
+    "course": "BBA – International Business Management",
     "img_url": "/images/student-ambassadors/student-04.webp",
-    "testimonial": "Pursuing a Master's degree in Artificial Intelligence abroad was a dream come true. The Lithuania education consultant team guided me through admissions, documentation, and visa procedures. Their support helped me achieve my academic goals with confidence."
+    "testimonial": "My dream of pursuing international education is becoming a reality with my study plans in Finland. Understanding the admission and visa requirements was an important part of my journey. The guidance I received helped me prepare for the different formalities and move forward with confidence. I am excited to begin my BBA in International Business Management at Karelia University of Applied Sciences."
   },
-  {
-    "name": "Gurpreet Singh",
-    "university": "Kazimieras Simonavicius University",
-    "country": "Lithuania",
-    "course": "Bachelor in Hospitality Management",
-    "img_url": "/images/student-ambassadors/student-05.webp",
-    "testimonial": "The entire process was smooth and well-organised. I received excellent assistance with university admission and Lithuania student visa requirements. The team was always available whenever I needed guidance, making my journey stress-free."
-  },
-  {
-    "name": "Manpreet Singh",
-    "university": "Kazimieras Simonavicius University",
-    "country": "Lithuania",
-    "course": "Bachelor's in Business Management",
-    "img_url": "/images/student-ambassadors/student-06.webp",
-    "testimonial": "I am grateful for the support I received throughout my study abroad application. From selecting the right programme to completing the Lithuania university admission process, everything was handled professionally and efficiently."
-  },
-  {
-    "name": "Mehak Jain",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "Bachelor in Computer Engineering",
-    "img_url": "/images/student-ambassadors/student-07.webp",
-    "testimonial": "I was looking for trusted guidance to study abroad in Lithuania, and I received exactly that. The admission process was smooth, and the team provided complete support for visa preparation. Their professionalism made a huge difference."
-  },
-  {
-    "name": "Prem Kumar",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "Bachelor in Mechatronics and Robotics",
-    "img_url": "/images/student-ambassadors/student-08.webp",
-    "testimonial": "My dream of studying engineering abroad became a reality thanks to the expert guidance I received. The Study in Lithuania Centre helped me understand every step of the admission and visa process, making everything simple and transparent."
-  },
-  {
-    "name": "Himanshi Vaid",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "MSc Data Science",
-    "img_url": "/images/student-ambassadors/student-09.webp",
-    "testimonial": "The counselling and support I received were outstanding. The team guided me throughout the Lithuania higher education application process and ensured all my documents were prepared correctly. I am thankful for their dedication and assistance."
-  },
-  {
-    "name": "Parth Raja Sahu",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "Master in Mechanical Engineering",
-    "img_url": "/images/student-ambassadors/student-10.webp",
-    "testimonial": "My experience with the Lithuania study abroad consultant team was exceptional. They provided clear guidance on university selection, applications, and visa procedures. Their support helped me start my Master's degree journey without any complications."
-  },
-  {
-    "name": "Pratishtha Golia",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "Bachelor's in Computer Science",
-    "img_url": "/images/student-ambassadors/student-11.webp",
-    "testimonial": "The team made my admission journey smooth and hassle-free. From choosing the right programme to preparing for my Lithuania student visa application, I received complete support. I highly recommend their services to future students."
-  },
-  {
-    "name": "Hashmita H. Sargunam",
-    "university": "Vilnius Technical University",
-    "country": "Lithuania",
-    "course": "Bachelor's in Computer Science",
-    "img_url": "/images/student-ambassadors/student-12.webp",
-    "testimonial": "I am grateful for the professional guidance I received throughout my study abroad journey. The team helped me with university applications, documentation, and visa preparation. Thanks to their support, I was able to begin my studies in Lithuania confidently."
-  }
 ]
 
   const schemaData = {

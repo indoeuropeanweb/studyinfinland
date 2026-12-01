@@ -64,7 +64,7 @@ const page = () => {
       url: "https://www.studyinfinland.in",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.studyinfinland.in/wp-content/uploads/logo.png",
+        url: "https://www.studyinfinland.in/images/logos/logo.png",
       },
     },
     {

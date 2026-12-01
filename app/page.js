@@ -32,7 +32,7 @@ export const metadata = {
     siteName: "Study in Finland",
     images: [
       {
-        url: "https://www.studyinfinland.in/images/logos/logo.webp",
+        url: "https://www.studyinfinland.in/images/logos/logo.png",
         width: 1200,
         height: 630,
         alt: "Study in Finland",

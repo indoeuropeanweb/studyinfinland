@@ -70,7 +70,7 @@ const page = () => {
       url: "https://www.studyinfinland.in",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.studyinfinland.in/images/logos/logo.webp",
+        url: "https://www.studyinfinland.in/images/logos/logo.png",
       },
     },
     {
